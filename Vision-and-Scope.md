@@ -24,7 +24,7 @@ SurveyMonkey offers similar poll question types to Google Forms and better forma
 |:------------|:--------------------------------------------------|
 | Event Organizer | Easy way to get custom user feedback on an event.    |
 | Student Groups  | Query members' preferences or opinions, see ongoing results.  |
-| Poll Respondant | Find and respond to a poll quickly, have my identity protected, see a summary of how others have responded. |
+| Poll Respondent | Find and respond to a poll quickly, have my identity protected, see a summary of how others have responded. |
 | Event Participant | See how everyone responds to a poll about the event. |
 
 
