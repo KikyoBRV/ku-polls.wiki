@@ -8,37 +8,15 @@ Revised: 20-8-2024
 
 ## Background
 
-KU staff and students often want to conduct polls or surveys
-within KU, or within an organization or group at KU.
-The polls or surveys provide input for making decisions,
-planning events, learning others' preferences, and feedback
-such an evalution form for an event.
+KU staff and students often need to conduct polls or surveys within KU, or within an organization or group at KU. These polls or surveys provide input for decision-making, event planning, understanding others' preferences, and gathering feedback, such as through an evaluation form for an event.
 
-The most common poll or survey questions are multiple choice, 
-where the respondant selects a choice from a list of choices.
-Other common formats are ratings such as 1 to 5, and short answer items.
+The most common poll or survey questions are multiple-choice, where respondents select an option from a list of choices. Other common formats include ratings, such as 1 to 5, and short answer items.
 
-There are existing applications for this on the Internet,
-such as Google Forms and SurveyMonkey, but they
-have limitations or unwanted features. 
+There are existing applications for this on the Internet, such as Google Forms and SurveyMonkey, but they have limitations or unwanted features.
 
-Google Forms provides many different poll formats, such as multiple choice,
-check box, linear scale (1-5), short answer, date selection, and choice grids.
-Some limitations are that it cannot set opening and closing date/times for poll questions,
-the poll creator must carefully set options to ensure that each user can submit only 1 response
-and be able to edit a prior response, and no way to restrict who
-can submit an answer. 
-G-Suite customers can restrict responses to their organization,
-but no finer granularity.
+Google Forms provides many different poll formats, such as multiple choice, checkboxes, linear scale (1-5), short answer, date selection, and choice grids. However, it has limitations, such as the inability to set opening and closing dates/times for poll questions. The poll creator must carefully configure options to ensure that each user can submit only one response and edit a prior response. Additionally, there is no way to restrict who can submit an answer. G-Suite customers can restrict responses to their organization, but with no finer granularity.
 
-
-SurveyMonkey has even poll question types similar to Google Forms and better formatting,
-but it is a commercial product with limits on free forms, 
-including limit on the number of survey items and number of responses.
-The survey creator can limit the total number of responses,
-IP addresses of allow respondants, or create a password (one password
-used by everyone) to limit respondants, but no way to limit based
-on domain or individual identity. 
+SurveyMonkey offers similar poll question types to Google Forms and better formatting, but it is a commercial product with limitations on free forms, including limits on the number of survey items and responses. The survey creator can limit the total number of responses, restrict by IP addresses, or create a password (one password used by everyone) to limit respondents, but there is no way to restrict based on domain or individual identity.
 
 ### Stakeholders and Their Interests
 
