@@ -15,5 +15,6 @@ Google Forms provides many different poll formats, such as multiple choice, chec
 SurveyMonkey has even poll question types similar to Google Forms and better formatting, but it is a commercial product with limits on free forms, including limit on the number of survey items and number of responses. The survey creator can limit the total number of responses, IP addresses of allow respondants, or create a password (one password used by everyone) to limit respondants, but no way to limit based on domain or individual identity.
 
 ## Stakeholders and Their Interests
-| Stakeholder                   | Goal or Needs                      |
-|----------------------  | --------------------------------|
+| Stakeholder            | Goal or Needs |
+|----------------------  | --------------|
+|Event Organizer| Easy way to get custom user feedback on an event.|
