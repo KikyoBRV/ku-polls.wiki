@@ -13,3 +13,5 @@ There are existing applications for this on the Internet, such as Google Forms a
 Google Forms provides many different poll formats, such as multiple choice, check box, linear scale (1-5), short answer, date selection, and choice grids. Some limitations are that it cannot set opening and closing date/times for poll questions, the poll creator must carefully set options to ensure that each user can submit only 1 response and be able to edit a prior response, and no way to restrict who can submit an answer. G-Suite customers can restrict responses to their organization, but no finer granularity.
 
 SurveyMonkey has even poll question types similar to Google Forms and better formatting, but it is a commercial product with limits on free forms, including limit on the number of survey items and number of responses. The survey creator can limit the total number of responses, IP addresses of allow respondants, or create a password (one password used by everyone) to limit respondants, but no way to limit based on domain or individual identity.
+
+## Stakeholders and Their Interests
