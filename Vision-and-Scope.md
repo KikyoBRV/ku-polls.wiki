@@ -1,6 +1,6 @@
 # KU Polls Vision and Scope
 
-Author: Buravit Yenjit
+Author: Buravit Yenjit \n
 Revised: 20-8-2024
 
 ## Background
