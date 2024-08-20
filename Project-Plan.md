@@ -52,7 +52,7 @@ Each iteration starts on Monday and ends on Sunday.
 
 ## Technology and Tools
 
-- The application is written in Python using the Play web framework name "Django".
+- The application is written in Python using the web framework name "Django".
 - Github Wiki for project documents.
 - Github Project for backlog, task planning, and iteration task boards.
 - Pycharm IDE for coding and running tests.
