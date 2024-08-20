@@ -8,7 +8,7 @@ Revised: 20-8-2024
 
 ## Background
 
-KU staff and students often need to conduct polls or surveys within KU, or within an organization or group at KU. These polls or surveys provide input for decision-making, event planning, understanding others' preferences, and gathering feedback, such as through an evaluation form for an event.
+KU staff and students often need to conduct polls or surveys within KU, or within an organization or group at KU. The polls or surveys provide input for decision-making, event planning, understanding others' preferences, and gathering feedback, such as through an evaluation form for an event.
 
 The most common poll or survey questions are multiple-choice, where respondents select an option from a list of choices. Other common formats include ratings, such as 1 to 5, and short answer items.
 
