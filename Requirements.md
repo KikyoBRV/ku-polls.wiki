@@ -1,7 +1,5 @@
 # KU Polls Requirements
 
-## Main Features
-
 1. Poll or survey questions offer multiple choices for respondents to select from. Each poll question can have a specific start and end date (the polling period). If no dates are set, the poll remains open indefinitely.
 2. Authenticated users can submit their responses to any poll question during the polling period.
 3. Users can revisit a poll page to view or modify their response as long as the polling period is still active.
