@@ -6,3 +6,6 @@ The project will produce a web application for conducting polls and surveys that
 * [Vision and Scope](https://github.com/KikyoBRV/ku-polls/wiki/Vision-and-Scope)
 * [Requirements](https://github.com/KikyoBRV/ku-polls/wiki/Requirements)
 * [Project Plan](https://github.com/KikyoBRV/ku-polls/wiki/Project-Plan)
+
+## Iteration Plans
+* [Iteration 1](https://github.com/KikyoBRV/ku-polls/wiki/Iteration-1-Plan)
