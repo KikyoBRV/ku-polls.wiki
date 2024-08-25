@@ -1,6 +1,6 @@
 Welcome to the ku-polls wiki!
 
-The project will produce a web application for conducting polls and surveys that satisfies the requirements as specified in [[Requirements]]. The application will be written in Python and runnable on Windows, Linux, or MacOS hosts containing the required software.
+The project will develop a web application for conducting polls and surveys, meeting the specified [[Requirements]]. This application will be written in Python and compatible with Windows, Linux, or macOS systems that have the necessary software.
 
 ## Catalogue
 * [Vision and Scope](https://github.com/KikyoBRV/ku-polls/wiki/Vision-and-Scope)
