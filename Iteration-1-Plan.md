@@ -19,3 +19,6 @@ Develop a web application that presents poll questions and lets users select fro
 4. After voting, users can see the updated total votes for each choice.
 5. Poll data is retained across application restarts.
 6. Admin users have the ability to add, edit, and delete polls.
+
+# Tasks
+All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/KikyoBRV/projects/1).
