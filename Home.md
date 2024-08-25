@@ -8,4 +8,4 @@ The project will produce a web application for conducting polls and surveys that
 * [Project Plan](https://github.com/KikyoBRV/ku-polls/wiki/Project-Plan)
 
 ## Iteration Plans
-* [Iteration 1](https://github.com/KikyoBRV/ku-polls/wiki/Iteration-1-Plan)
+* [Iteration 1 Plan](https://github.com/KikyoBRV/ku-polls/wiki/Iteration-1-Plan)
