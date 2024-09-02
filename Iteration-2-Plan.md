@@ -22,4 +22,4 @@ Enhance the functionality by including an end date for polls, refining navigatio
 6. All work has been thoroughly checked, reviewed, and committed to GitHub.
 
 ## Task
-[Iteration 2 Project Board](https://github.com/users/KikyoBRV/projects/1/views/9)
+All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/KikyoBRV/projects/1/views/9)
