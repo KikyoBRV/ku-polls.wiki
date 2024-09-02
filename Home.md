@@ -5,7 +5,7 @@ The project will develop a web application for conducting polls and surveys, mee
 ## Catalogue
 * [Vision and Scope](https://github.com/KikyoBRV/ku-polls/wiki/Vision-and-Scope): Establishes project goals, identifies the target audience, and outlines overall objectives.
 
-* [Requirements](../../Requirements): Defines the system's required functions and functional needs.
+* [Requirements](../../../Requirements): Defines the system's required functions and functional needs.
 
 * [Project Plan](../../wiki/Project-Plan): Details the timelines, milestones, and resources required for project execution.
 
