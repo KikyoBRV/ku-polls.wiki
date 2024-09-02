@@ -21,5 +21,5 @@ Enhance the functionality by including an end date for polls, refining navigatio
 5. The CSS styling is well-applied, making the page text clear and easy to read.
 6. All work has been thoroughly checked, reviewed, and committed to GitHub.
 
-## Task
+## Tasks
 All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/KikyoBRV/projects/1/views/9)
