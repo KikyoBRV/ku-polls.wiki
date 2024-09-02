@@ -20,3 +20,6 @@ Enhance the functionality by including an end date for polls, refining navigatio
 4. All unit tests have passed successfully.
 5. The CSS styling is well-applied, making the page text clear and easy to read.
 6. All work has been thoroughly checked, reviewed, and committed to GitHub.
+
+## Task
+[Iteration 2 Project Board](https://github.com/users/KikyoBRV/projects/1/views/9)
