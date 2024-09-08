@@ -11,6 +11,8 @@ The project will develop a web application for conducting polls and surveys, mee
 
 * [Domain Model](https://github.com/KikyoBRV/ku-polls/wiki/Domain-Model): Describes the key entities, relationships, and data structures within the system.
 
+* [Installation and configuration](https://github.com/KikyoBRV/ku-polls/wiki/Installation-and-configuration)
+
 ## Iteration Plans
 * [Iteration 1 Plan](https://github.com/KikyoBRV/ku-polls/wiki/Iteration-1-Plan) 
 * [Iteration 2 Plan](https://github.com/KikyoBRV/ku-polls/wiki/Iteration-2-Plan)
