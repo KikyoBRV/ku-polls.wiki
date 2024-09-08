@@ -12,7 +12,13 @@ Enhance the functionality by including an end date for polls, refining navigatio
 6. Visitors have the option to log in and out of the system.
 
 ## Acceptance Criteria
-
+1. Users must be able to log in and log out successfully.
+2. Each user can vote only once per poll, but they can change their vote.
+3. Users receive confirmation messages after submitting their vote.
+4. Previous votes are shown when a user revisits a poll.
+5. The user interface remains consistent across all pages.
+6. All specified events are logged correctly with relevant details.
+7. Unit tests are created and pass successfully.
 
 ## Tasks
 All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/KikyoBRV/projects/1/views/9)
