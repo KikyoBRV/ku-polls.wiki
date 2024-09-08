@@ -14,3 +14,4 @@ The project will develop a web application for conducting polls and surveys, mee
 ## Iteration Plans
 * [Iteration 1 Plan](https://github.com/KikyoBRV/ku-polls/wiki/Iteration-1-Plan) 
 * [Iteration 2 Plan](https://github.com/KikyoBRV/ku-polls/wiki/Iteration-2-Plan)
+* [Iteration 3 Plan](https://github.com/KikyoBRV/ku-polls/wiki/Iteration-3-Plan)
