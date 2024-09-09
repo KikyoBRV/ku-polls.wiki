@@ -28,4 +28,4 @@ Enhance the functionality by including an end date for polls, refining navigatio
 7. Unit tests are created and pass successfully.
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/KikyoBRV/projects/1/views/9)
+All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/KikyoBRV/projects/1/views/10)
