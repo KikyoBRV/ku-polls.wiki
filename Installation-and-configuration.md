@@ -19,7 +19,7 @@ python -m venv venv
     ```
     On Windows:
     ```
-    .venv\Scripts\activate.bat
+    venv\Scripts\activate
     ```
 5. Install required packages
 ```
@@ -44,7 +44,10 @@ python manage.py migrate
 ```
 8. Load initial data
 ```
-python manage.py loaddata data/polls-v2.json
+python manage.py loaddata data/users.json
+```
+```
+python manage.py loaddata data/polls-v4.json
 ```
 9. Run server
 ```
