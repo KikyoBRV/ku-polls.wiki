@@ -25,11 +25,20 @@ python -m venv venv
 ```
 pip install -r requirements.txt
 ```
-6. Set Up the Secret Key (For Development) -- Create a file named .env in the same directory as "manage.py"
+6. Set Up the Secret Key 
+ - 6.1 open cmd then type "python"
+```
+python
+```
+ - 6.2 copy this line and place it in cmd
 ```
 from django.core.management.utils import get_random_secret_key
+```
+ - 6.3 After that place this one in cmd
+```
 print(get_random_secret_key())
 ```
+ - 6.4 Now you will get the secret key, copy it and replace value of "SECRET_KEY" in sample.env
 On Linux/MacOS:
 ```
 cp sample.env .env
