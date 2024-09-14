@@ -40,13 +40,6 @@ print(get_random_secret_key())
 ```
  - 6.4 Now you will get the secret key, copy it and replace value of "SECRET_KEY" in sample.env
 On Linux/MacOS:
-```
-cp sample.env .env
-```
-On Windows:
-```
-copy sample.env .env
-```
 7. Run database migration
 ```
 python manage.py migrate
