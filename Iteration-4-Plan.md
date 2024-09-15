@@ -15,6 +15,13 @@ Added a sign-up system and produced a high-quality, installable, and runnable po
 6. User can sign up there own username and password
 
 ## Acceptance Criteria
+1. Poll listing functionality with correct sorting  
+2. Successful GitHub Action setup for automated testing  
+3. Clear and precise installation instructions  
+4. Properly configured data fixtures for setup  
+5. Clean, flake8-compliant code  
+6. Addressed and resolved peer review feedback  
+7. Version 1.0.0 release tagged on GitHub  
 
 ## Task
 [Iteration 4 task board](https://github.com/users/KikyoBRV/projects/1/views/11)
