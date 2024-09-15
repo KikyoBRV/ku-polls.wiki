@@ -7,6 +7,12 @@ Added a sign-up system and produced a high-quality, installable, and runnable po
 3. Revise and clean code to follow flake8
 
 ## Features
+1.Display all published polls sorted by date (newest to oldest)
+2.GitHub Actions for automated unit testing
+3.Improved documentation (README.md and Installation.md)
+4.Data fixtures for easy setup
+5.Code quality improvements
+6. User can sign up there own username and password
 
 ## Acceptance Criteria
 
