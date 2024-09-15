@@ -2,6 +2,9 @@
 Added a sign-up system and produced a high-quality, installable, and runnable polls application.
 
 ## Milestone
+1. Add sign up system
+2. Revise UI of the application
+3. Revise and clean code to follow flake8
 
 ## Features
 
