@@ -24,4 +24,4 @@ Added a sign-up system and produced a high-quality, installable, and runnable po
 7. Version 1.0.0 release tagged on GitHub  
 
 ## Task
-[Iteration 4 task board](https://github.com/users/KikyoBRV/projects/1/views/11)
+All tasks were recorded on the[Iteration 4 task board](https://github.com/users/KikyoBRV/projects/1/views/11)
